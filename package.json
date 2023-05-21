@@ -24,7 +24,9 @@
     "axios": "^0.26.1",
     "date-fns": "^2.30.0",
     "datepicker": "^0.0.0",
+    "dotenv": "^8.2.0",
     "lodash": "^4.17.21",
+    "node-fetch": "^3.3.2",
     "react": "^18.2.0",
     "react-apexcharts": "^1.4.0",
     "react-datepicker": "^4.11.0",
@@ -46,8 +48,8 @@
     "web-vitals": "^1.1.1"
   },
   "scripts": {
-    "dev": "refine start",
-    "build": "refine build",
+    "dev": "node init && refine start",
+    "build": "node init && refine build",
     "test": "react-scripts test",
     "eject": "react-scripts eject",
     "refine": "refine"
